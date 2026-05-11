@@ -1,38 +1,276 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is D Balaji Reddy
-======================================================================================================================================
+<div align="center">
 
-Backend Developer
---------------------
+# 👋 Hey, I'm Dwarampudi Balaji Reddy
 
-I am a Computer Science and Engineering enthusiast at K L University with a stellar CGPA of 9.87, showcasing excellence from high school to college. Experienced in AI and ML through an impactful AICTE internship, with AWS Academy proficiency. As a Student Peer Mentor at KL University and Director of Community at Kognitiv Club, I've nurtured peers and crafted immersive AI and ML learning journeys. Proficient in C, Java, Python, HTML, CSS, Git, data structures, PostgreSQL, and ML.
-* 🌍  I'm based in Vijayawada
-* 🖥️  See my portfolio at [Balaji Reddy](http://dbr.netlify.app)
-* ✉️  You can contact me at [gmail](mailto:dwarampudibalajireddy@gmail.com)
-* 🧠  I'm learning OpenCV,DeepLearning,TensorFlow
-* 🤝  I'm open to collaborating on Django,Nodejs,SpringBoot Projects
+### 🚀 Backend Engineer • Python Developer • AI & Cloud Enthusiast
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&center=true&vCenter=true&width=700&lines=Backend+Engineer;Python+Developer;FastAPI+Developer;Django+Developer;AI+%26+Cloud+Enthusiast;Open+Source+Contributor" alt="Typing SVG" />
 
-### Skills
+---
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/dwarampudi-balaji-reddy">
+    <img src="https://img.shields.io/badge/LinkedIn-Dwarampudi%20Balaji%20Reddy-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+
+  <a href="https://github.com/baludbr">
+    <img src="https://img.shields.io/github/followers/baludbr?style=for-the-badge&logo=github" />
+  </a>
+
+  <a href="https://github.com/baludbr">
+    <img src="https://img.shields.io/github/stars/baludbr?style=for-the-badge&logo=github" />
+  </a>
+</p>
+
+</div>
+
+---
+
+# 🧠 About Me
+
+```python
+class BalajiReddy:
+
+    def __init__(self):
+        self.role = "Backend Engineer"
+        self.languages = ["Python", "Java", "SQL"]
+
+        self.interests = [
+            "Backend Development",
+            "Artificial Intelligence",
+            "Cloud Computing",
+            "System Design",
+            "Cyber Security"
+        ]
+
+    def current_focus(self):
+        return [
+            "FastAPI & Django",
+            "LLM Applications",
+            "Cloud-Native Systems",
+            "Scalable APIs"
+        ]
+
+me = BalajiReddy()
+```
+
+---
+
+# ⚡ Tech Stack
+
+## 👨‍💻 Languages
 
 <p align="left">
-<a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" /></a><a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/c-colored.svg" width="36" height="36" alt="C" /></a><a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" /></a><a href="https://www.oracle.com/java/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/java-colored.svg" width="36" height="36" alt="Java" /></a><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a><a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" height="36" alt="React" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a><a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" width="36" height="36" alt="PostgreSQL" /></a><a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="36" height="36" alt="MySQL" /></a><a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" width="36" height="36" alt="MongoDB" /></a><a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="36" height="36" alt="NodeJS" /></a><a href="https://flask.palletsprojects.com/en/2.0.x/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/flask-colored.svg" width="36" height="36" alt="Flask" /></a><a href="https://www.heroku.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/heroku-colored.svg" width="36" height="36" alt="Heroku" /></a><a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/django-colored.svg" width="36" height="36" alt="Django" /></a><a href="https://aws.amazon.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/aws-colored.svg" width="36" height="36" alt="Amazon Web Services" /></a>
+  <img src="https://skillicons.dev/icons?i=python,java,c,mysql" />
+</p>
+
+---
+
+## ⚙️ Backend
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=django,flask,fastapi,nodejs" />
+</p>
+
+---
+
+## ☁️ Cloud & DevOps
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=aws,azure,docker,linux,git,github" />
+</p>
+
+---
+
+## 🗄️ Databases
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgresql" />
+</p>
+
+---
+
+## 🤖 AI / ML
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch" />
 </p>
 
 
-### Socials
+---
 
-<p align="left"> <a href="https://www.facebook.com/balajireddy.dwarampudi.7/" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" width="32" height="32" /> </picture> </a> <a href="https://www.github.com/baludbr" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a> <a href="https://www.linkedin.com/in/dwarampudi-balaji-reddy/" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /> </picture> </a> <a href="https://www.x.com/Balajir66601497" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" width="32" height="32" /> </picture> </a></p>
+# 🔥 GitHub Streak
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=baludbr&label=Profile%20views&color=0e75b6&style=flat" alt="baludbr" /> </p>
+<div align="center">
 
+<img src="https://streak-stats.demolab.com?user=baludbr&theme=tokyonight&hide_border=true"/>
 
-### Badges
+</div>
 
-<b>My GitHub Stats</b>
+---
 
-<a href="http://www.github.com/baludbr"><img src="https://github-readme-stats.vercel.app/api?username=baludbr&show_icons=true&hide=&count_private=true&title_color=ef4444&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="baludbr's GitHub stats" /></a>
+# 🏆 GitHub Achievements
 
-<a href="http://www.github.com/baludbr"><img src="https://github-readme-streak-stats.herokuapp.com/?user=baludbr&stroke=ffffff&background=1c1917&ring=ef4444&fire=ef4444&currStreakNum=ffffff&currStreakLabel=ef4444&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
+<div align="center">
 
-<a href="https://github.com/baludbr" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=baludbr&langs_count=10&title_color=ef4444&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
+<img src="https://github-profile-trophy.vercel.app/?username=baludbr&theme=tokyonight&row=1&column=7&margin-w=15"/>
+
+</div>
+
+---
+
+# 📈 Contribution Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=baludbr&theme=tokyo-night&hide_border=true"/>
+
+</div>
+
+---
+
+# 🚀 Featured Projects
+
+## 🎭 EmoGen — Emotion & Gender Detection System
+
+🔹 Deep Learning audio classification system using CNN + RNN architectures.
+
+### ✨ Features
+- Emotion Recognition
+- Gender Classification
+- Audio Feature Extraction
+- TensorFlow Training Pipelines
+
+### 🛠️ Stack
+`Python` `TensorFlow` `Librosa` `NumPy`
+
+---
+
+## 💼 TalentHub — Recruitment Management Platform
+
+🔹 Enterprise recruitment workflow platform.
+
+### ✨ Features
+- Candidate Tracking
+- Resume Management
+- API-based Architecture
+- Admin Dashboard
+
+### 🛠️ Stack
+`Django` `MySQL` `REST APIs`
+
+---
+
+## 🚨 Person Detection & Instant Alert System
+
+🔹 Real-time intelligent surveillance system.
+
+### ✨ Features
+- Person Detection
+- Telegram Alerts
+- Camera Monitoring
+- MongoDB Integration
+
+### 🛠️ Stack
+`Python` `OpenCV` `MongoDB`
+
+---
+
+## 🖐️ SideVision — Gesture Controlled Presentation System
+
+🔹 AI-powered hand gesture slide controller.
+
+### ✨ Features
+- Slide Navigation
+- Draw & Erase
+- Gesture Tracking
+
+### 🛠️ Stack
+`Python` `Computer Vision`
+
+---
+
+# 🏅 Certifications
+
+🏆 AWS Certified Developer – Associate  
+🏆 AWS Certified Cloud Practitioner  
+🏆 Microsoft Azure Fundamentals  
+🏆 Azure AI Fundamentals  
+🏆 Red Hat Enterprise Application Developer  
+🏆 Oracle Machine Learning using Autonomous Database  
+🏆 PCAP – Programming Essentials in Python  
+
+---
+
+# 🥇 Achievements
+
+✨ Informatica Infathon 4.0 Finalist  
+✨ TCS CodeVita Top Ranker  
+✨ LeetCode 100 Days Badge  
+✨ TechGig Code Gladiators Finalist  
+
+---
+
+# 📚 Research Publication
+
+## 🧬 Early Detection of Skin Cancer using Machine Learning
+
+📄 Published in IEEE (2024)
+
+---
+
+# ✍️ Interests
+
+- 🔥 Large Language Models (LLMs)
+- ⚡ FastAPI vs Django
+- 🛡️ Secure Backend Development
+- ☁️ Cloud Architecture
+- 📈 API Optimization
+- 🤖 AI Engineering
+
+---
+
+# 🤝 Leadership & Community
+
+## 🚀 Kognitiv Club
+- Advisor
+- Former Vice President
+
+## 🌍 SwechaAP
+Volunteer & SPOC for Web Development Initiatives
+
+---
+
+# 🎯 2026 Goals
+
+- ✅ Build scalable cloud-native applications
+- ✅ Contribute more to Open Source
+- ✅ Develop AI-powered products
+- ✅ Master Distributed Systems
+- ✅ Explore advanced System Design
+
+---
+
+# 🌐 Connect With Me
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/dwarampudi-balaji-reddy">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="https://github.com/baludbr">
+  <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+## ⭐ “Build systems that scale, write code that lasts.”
+
+<img src="https://komarev.com/ghpvc/?username=baludbr&label=Profile%20Views&color=blueviolet&style=for-the-badge" />
+
+</div>
