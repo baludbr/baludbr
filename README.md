@@ -1,267 +1,44 @@
 <div align="center">
 
-# 👋 Hey, I'm Dwarampudi Balaji Reddy
+# Dwarampudi Balaji Reddy
 
-### 🚀 Backend Engineer • Python Developer • AI & Cloud Enthusiast
+### AI Implementation Engineer | Backend Developer | Python & Cloud Enthusiast
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&center=true&vCenter=true&width=700&lines=Backend+Engineer;Python+Developer;FastAPI+Developer;Django+Developer;AI+%26+Cloud+Enthusiast;Open+Source+Contributor" alt="Typing SVG" />
-
----
-
-<p align="center">
+<p align="left">
   <a href="https://www.linkedin.com/in/dwarampudi-balaji-reddy">
-    <img src="https://img.shields.io/badge/LinkedIn-Dwarampudi%20Balaji%20Reddy-blue?style=for-the-badge&logo=linkedin" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin" alt="LinkedIn" />
   </a>
-
-  <a href="https://github.com/baludbr">
-    <img src="https://img.shields.io/github/followers/baludbr?style=for-the-badge&logo=github" />
+  <a href="mailto:dwarampudibalajireddy14@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=flat-square&logo=gmail" alt="Email" />
   </a>
-
-  <a href="https://github.com/baludbr">
-    <img src="https://img.shields.io/github/stars/baludbr?style=for-the-badge&logo=github" />
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=baludbr&label=Profile%20Views&color=blueviolet&style=flat-square" alt="Profile Views" />
 </p>
 
+---
+
+## 👨‍💻 Professional Summary
+
+I am an **AI Implementation Engineer** at Safertek with a strong foundation in backend engineering, database optimization, and scalable system design. I recently transitioned into AI Engineering, focusing on Generative AI, Large Language Models (LLMs), and Retrieval-Augmented Generation (RAG). 
+
+I hold a B.Tech (Hons) in Computer Science from KL University (CGPA: 9.72) and am an IEEE-published author. I am passionate about combining robust software engineering fundamentals with emerging AI technologies to build efficient, production-grade intelligent systems.
+
+---
 </div>
 
----
-
-# 🧠 About Me
-
-```python
-class BalajiReddy:
-
-    def __init__(self):
-        self.role = "Backend Engineer"
-        self.languages = ["Python", "Java", "SQL"]
-
-        self.interests = [
-            "Backend Development",
-            "Artificial Intelligence",
-            "Cloud Computing",
-            "System Design",
-            "Cyber Security"
-        ]
-
-    def current_focus(self):
-        return [
-            "FastAPI & Django",
-            "LLM Applications",
-            "Cloud-Native Systems",
-            "Scalable APIs"
-        ]
-
-me = BalajiReddy()
-```
-
----
-
-# ⚡ Tech Stack
-
-## 👨‍💻 Languages
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,java,c,mysql" />
-</p>
-
----
-
-## ⚙️ Backend
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=django,flask,fastapi,nodejs" />
-</p>
-
----
-
-## ☁️ Cloud & DevOps
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=aws,azure,docker,linux,git,github" />
-</p>
-
----
-
-## 🗄️ Databases
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgresql" />
-</p>
-
----
-
-## 🤖 AI / ML
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch" />
-</p>
-
-
----
-
-# 🔥 GitHub Streak
+## 📊 GitHub Dashboards
 
 <div align="center">
+  
+  <img src="https://github-readme-stats.vercel.app/api?username=baludbr&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" width="48%" alt="Balaji's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=baludbr&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="48%" alt="Top Languages" />
 
-<img src="https://streak-stats.demolab.com?user=baludbr&theme=tokyonight&hide_border=true"/>
+  <br/>
 
-</div>
+  <img src="https://streak-stats.demolab.com?user=baludbr&theme=tokyonight&hide_border=true" width="97%" alt="GitHub Streak" />
 
----
+  <br/>
 
-# 🏆 GitHub Achievements
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=baludbr&theme=tokyonight&row=1&column=7&margin-w=15"/>
-
-</div>
-
----
-
-# 📈 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=baludbr&theme=tokyo-night&hide_border=true"/>
-
-</div>
-
----
-
-# 🚀 Featured Projects
-
-## 🎭 EmoGen — Emotion & Gender Detection System
-
-🔹 Deep Learning audio classification system using CNN + RNN architectures.
-
-### ✨ Features
-- Emotion Recognition
-- Gender Classification
-- Audio Feature Extraction
-- TensorFlow Training Pipelines
-
-### 🛠️ Stack
-`Python` `TensorFlow` `Librosa` `NumPy`
-
----
-
-## 💼 TalentHub — Recruitment Management Platform
-
-🔹 Enterprise recruitment workflow platform.
-
-### ✨ Features
-- Candidate Tracking
-- Resume Management
-- API-based Architecture
-- Admin Dashboard
-
-### 🛠️ Stack
-`Django` `MySQL` `REST APIs`
-
----
-
-## 🚨 Person Detection & Instant Alert System
-
-🔹 Real-time intelligent surveillance system.
-
-### ✨ Features
-- Person Detection
-- Telegram Alerts
-- Camera Monitoring
-- MongoDB Integration
-
-### 🛠️ Stack
-`Python` `OpenCV` `MongoDB`
-
----
-
-## 🖐️ SideVision — Gesture Controlled Presentation System
-
-🔹 AI-powered hand gesture slide controller.
-
-### ✨ Features
-- Slide Navigation
-- Draw & Erase
-- Gesture Tracking
-
-### 🛠️ Stack
-`Python` `Computer Vision`
-
----
-
-# 🏅 Certifications
-
-🏆 AWS Certified Developer – Associate  
-🏆 AWS Certified Cloud Practitioner  
-🏆 Microsoft Azure Fundamentals  
-🏆 Azure AI Fundamentals  
-🏆 Red Hat Enterprise Application Developer  
-🏆 Oracle Machine Learning using Autonomous Database  
-🏆 PCAP – Programming Essentials in Python  
-
----
-
-# 🥇 Achievements
-
-✨ Informatica Infathon 4.0 Finalist  
-✨ TCS CodeVita Top Ranker  
-✨ LeetCode 100 Days Badge  
-✨ TechGig Code Gladiators Finalist  
-
----
-
-# 📚 Research Publication
-
-## 🧬 Early Detection of Skin Cancer using Machine Learning
-
-📄 Published in IEEE (2024)
-
----
-
-# ✍️ Interests
-
-- 🔥 Large Language Models (LLMs)
-- ⚡ FastAPI vs Django
-- 🛡️ Secure Backend Development
-- ☁️ Cloud Architecture
-- 📈 API Optimization
-- 🤖 AI Engineering
-
----
-
-# 🤝 Leadership & Community
-
-## 🚀 Kognitiv Club
-- Advisor
-- Former Vice President
-
-## 🌍 SwechaAP
-Volunteer & SPOC for Web Development Initiatives
-
----
-
-# 🎯 2026 Goals
-
-- ✅ Build scalable cloud-native applications
-- ✅ Contribute more to Open Source
-- ✅ Develop AI-powered products
-- ✅ Master Distributed Systems
-- ✅ Explore advanced System Design
-
----
-
-# 🌐 Connect With Me
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/dwarampudi-balaji-reddy">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="https://github.com/baludbr">
-  <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github"/>
-</a>
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=baludbr&theme=tokyo-night&hide_border=true&area=true" width="97%" alt="Contribution Graph" />
 
 </div>
 
@@ -269,8 +46,118 @@ Volunteer & SPOC for Web Development Initiatives
 
 <div align="center">
 
-## ⭐ “Build systems that scale, write code that lasts.”
+## 💼 Experience & Education
 
-<img src="https://komarev.com/ghpvc/?username=baludbr&label=Profile%20Views&color=blueviolet&style=for-the-badge" />
+</div>
+
+**SAFERTEK Software** | *Hyderabad, India*
+*   **AI Implementation Engineer** *(Sep 2026 – Present)*
+    *   Developing innovative solutions in Generative AI and LLMs.
+    *   Integrating LLM capabilities with backend systems and developing RAG pipelines.
+*   **Implementation Developer** *(Sep 2025 – Sep 2026)*
+    *   Optimized enterprise applications, improving database performance by over 95% via query optimization.
+    *   Created automated testing frameworks, reducing manual testing time from days to hours.
+*   **Backend Intern** *(Nov 2024 – Aug 2025)*
+    *   Optimized SQL queries (85% reduction in execution time).
+    *   Migrated databases from MS SQL Server to MariaDB, improving performance by 60%.
+
+**Turing** | *Remote*
+*   **LLM Python Engineer (RLHF)** *(Jul 2024 – Jan 2025)*
+    *   Contributed to fine-tuning large language models, preparing RLHF datasets, and improving function-calling behavior across Python, SQL, and Java domains.
+
+**KL University** | *Vijayawada, India*
+*   **B.Tech (Hons) in Computer Science** *(Aug 2021 – May 2025)* | **CGPA: 9.72**
+
+---
+
+<div align="center">
+
+## 🛠️ Technical Stack
+
+</div>
+
+<div align="center">
+  <p><b>Languages</b></p>
+  <img src="https://skillicons.dev/icons?i=python,java,c,mysql" alt="Languages" />
+  
+  <p><b>Backend & Frameworks</b></p>
+  <img src="https://skillicons.dev/icons?i=django,flask,fastapi,nodejs" alt="Backend" />
+  
+  <p><b>Cloud, DevOps & Databases</b></p>
+  <img src="https://skillicons.dev/icons?i=aws,azure,docker,linux,git,github,mysql,mongodb,postgresql" alt="Cloud and DB" />
+  
+  <p><b>AI & Machine Learning</b></p>
+  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch" alt="AI and ML" />
+</div>
+
+---
+
+<div align="center">
+
+## 🚀 Featured Projects
+
+</div>
+
+**EmoGen — Emotion & Gender Detection System**
+> Deep learning audio classification system utilizing CNN + RNN architectures.
+> *Tech Stack: Python, TensorFlow, Librosa, NumPy*
+
+**TalentHub — Recruitment Management Platform**
+> Enterprise recruitment workflow platform featuring candidate tracking and resume management.
+> *Tech Stack: Django, MySQL, REST APIs*
+
+**Person Detection & Instant Alert System**
+> Real-time intelligent surveillance system with Telegram alerts and MongoDB integration.
+> *Tech Stack: Python, OpenCV, MongoDB*
+
+**SideVision — Gesture Controlled Presentation System**
+> AI-powered hand gesture slide controller featuring gesture tracking and draw/erase capabilities.
+> *Tech Stack: Python, Computer Vision*
+
+---
+
+<div align="center">
+
+## 📄 Research & Publications
+
+</div>
+
+*   **Early Detection of Skin Cancer using Machine Learning** 
+    *   Published in IEEE (2024) | *A Systematic Review on Machine Learning Techniques*
+*   **AI-Driven Personalization in Inflight Catering** 
+    *   Published in *Journal of Computer Science & Technology Studies* (2025)
+
+---
+
+<div align="center">
+
+## 🏅 Certifications & Achievements
+
+</div>
+
+*   **AWS Certified Developer – Associate** & **Cloud Practitioner**
+*   **Microsoft Certified:** Azure Fundamentals & Azure AI Fundamentals
+*   **Salesforce Certified AI Associate** | **PCAP – Python**
+*   **TechGig Code Gladiators '23:** Finalist
+*   **TCS CodeVita:** Top Ranker
+*   **Competitive Programming:** 3-Star CodeChef, LeetCode 100 Days Badge
+
+---
+
+<div align="center">
+
+## 🤝 Leadership & Community
+
+</div>
+
+*   **Kognitiv Club** — Advisor & Former Vice President
+*   **SwechaAP** — Volunteer & SPOC for Web Development Initiatives
+*   **KL University** — Student Peer Mentor & Teaching Assistant *(2022 - 2024)*
+
+---
+
+<div align="center">
+
+*"Build systems that scale, write code that lasts."*
 
 </div>
